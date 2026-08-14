@@ -57,6 +57,4 @@ On sparse graphs (m = Θ(n)): Karger 2000 dominates at O(n log³ n).
 
 ## Contents
 
-```
-report/   22-page technical report with complete proofs and Chernoff analyses
-```
+- `report/` — 22-page technical report with complete proofs and Chernoff analyses
